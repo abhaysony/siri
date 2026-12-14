@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After you buy your domain, add this line (with your real domain):
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace every "https://YOUR-DOMAIN" with your real domain before uploading -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN/</loc></url>
+  <url><loc>https://YOUR-DOMAIN/wedding.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/blog.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/blog.html?b=bangalore-wedding-planning-timeline</loc></url>
+  <url><loc>https://YOUR-DOMAIN/blog.html?b=wedding-stage-decor-ideas</loc></url>
+  <url><loc>https://YOUR-DOMAIN/blog.html?b=wedding-catering-checklist</loc></url>
+  <url><loc>https://YOUR-DOMAIN/blog.html?b=corporate-event-planning-checklist</loc></url>
+  <url><loc>https://YOUR-DOMAIN/gallery.html</loc></url>
+</urlset>
